@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>password generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <p id = "result">asjdfkla</p>
+
+        <button id = "btn">パスワードを生成</button>
+        <fieldset>
+            <legend>
+                オプション
+            </legend>
+            <label>
+                長さ(<span id="password-length">8</span>)
+                <input id="slider" type="range" min="8" max="24" value="8">
+            </label>
+            <label>
+                数字
+                <input id="numbers-checkbox" type="checkbox">
+            </label>
+            <label>
+                記号
+                <input id = "symbols-checkbox" type="checkbox">
+            </label>
+            
+        </fieldset>
+    </main>
+
+ <script src="script.js"></script>
+    
+</body>
+</html>
